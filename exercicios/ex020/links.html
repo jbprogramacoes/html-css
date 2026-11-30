@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style> 
+        /* Seletores personalizados  nas CSS - Cap 15 aula 04
+            #  = id
+            .  = class
+            :  = pseudo-class
+            :: = pseudo-element
+            >  = clildren
+        */
+        body{
+        font-family: Arial, Helvetica, sans-serif;
+        }
+        a {
+        color: red;
+        text-decoration: none; /*Tira o sublinhado do texto*/
+        font-weight: bold; /*Deixa o texto em negrito*/
+        }
+        a:visited{
+        color: blueviolet;
+        }
+        a:hover{ /*sub-classe*/
+            color: black;
+            text-decoration: underline; /*Sublinha o texto ao passsar o mouse em cima*/
+        }
+        a:active{ /*Quando o link esta clicado muda de cor*/
+            color: yellow;
+        }
+        .especial {
+            background-color: cyan;
+        }
+        .especial::before{
+            content: "→" 
+        }
+        .especial::after{
+            content: "←";
+            text-decoration: none;
+            font-weight: normal;
+            color: darkgray;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://github.com/juniorbaia29" target="_blank">Repositório GitHub</a></li> <!--A função target="_blank" abre a pagina em uma nova aba-->
+        <li><a href="https://www.youtube.com/@jbnasestradas.4250"target="_blank" class="especial">Canal do YouTube</a></li>
+        <li><a href="https://www.cursoemvideo.com" target="_blank">Site de Curso em Video</a></li>
+    </ul>
+    
+</body>
+</html>

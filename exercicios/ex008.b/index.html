@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outras formatações</title>
+</head>
+<body>
+    <h1>Outras formatações</h1>
+    <h2>Código-fonte</h2>
+    <p>O comando document.getElementBy/Id('teste') é escrito em liguagem JavaScript.</p>
+    <!--O comando CODE exibi o codigo em texto da forma monoespaçada, ou seja, o codigo da forma correta.-->
+    <p>O comando <code>document.getElementBy/Id('teste')</code> é escrito em liguagem JavaScript.</p>
+    <code>
+        num = int(input('Digite um número'))
+        if num % 2 == 0:
+            print(f'O número {num} é PAR')
+        else:
+            print(f'O número {num} é IMPAR)
+        print('Fim do programa')
+    </code>
+<!--Para organizar o codigo com a indentação, utilizar a tag PRE antes da tag CODE-->
+    <pre>
+        <code>
+    num = int(input('Digite um número'))
+    if num % 2 == 0:
+        print(f'O número {num} é PAR')
+    else:
+        print(f'O número {num} é IMPAR)
+    print('Fim do programa')
+        </code>
+    </pre>
+    <h2>Citações Simples</h2> <!--Usa-se a tag Q para colocar frases entre paretêses-->
+    <p>Como diria o pai de um amigo: <q>o computador é um burro muito rápido</q></p>
+    <h2>Citações Completas</h2>
+    <p>Segundo Thamires Santos, na sua postagem do dia 09/11/2020 no site do educamais brasil:</p>
+    <!--A tag BLOCKQUOTE cria a citação, a tag CITE você inclui a URL da pagina que você pegou a citação-->
+    <blockquote cite="https://www.google.com.br/books/edition/Rodeios_e_Vaquejadas_Tudo_Aquilo_Que_De/PfkOEAAAQBAJ?hl=pt-BR&gbpv=1&dq=doma+racional&pg=PT180&printsec=frontcover">Há dois métodos de citação direção direta. Se for curta, quer dizer, possuir menos de três linhas, pode aparecer em um parágrafo normal mas entre aspas. Caso seja longa, isto é, tiver acima de três linhas, deve ser criado um parágrafo à parte, com letras menores (fonte tamanho 10 ou 11) e um recuo de 4 cm em relação à margem esquerda. 
+
+    </blockquote>
+    <h2>Abreviações</h2>
+    <p>Estou estudando <abbr title="HyperText Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>.
+        Estou adorando.
+    </p> 
+    <h2>Texto invertido</h2>
+    <p><bdo dir="ltr">Estou aprendendo a criar coisas em HTML.</bdo></p> 
+    <p><bdo dir="rtl">Estou aprendendo a criar coisas em HTML</bdo></p>  
+    
+</body>
+</html>

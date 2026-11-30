@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de caixas</title>
+    <style>
+        h1{ /*box-level*/
+            background-color: rgb(196, 194, 194);
+            height: 300px;
+            width: 300px;  
+
+            border-width: 10px;
+            border-style: solid;
+            border-color: blue;
+
+            border: 10px solid blue; /*Mesma coisa que as 3 linhas acima, porém mais resumido*/
+
+            padding-top: 10px;      /*Cima*/
+            padding-right: 10px;    /*Direita*/
+            padding-bottom: 10px;   /*Baixo*/
+            padding-left: 10px;     /*Esquerda*/
+
+            padding: 10px; /*Mesma coisa que as 4 linhas acima, porém mais resumido. Também posso colocar: padding:10px auto 10px auto, neste caso o auto centraliza a direita e a esquerda*/
+           
+            /*margin:auto; Centraliza a caixa, porém não pode ter outras configurações de margin*/
+            margin-top: 10px;       /*Cima*/
+            margin-right: 10px;     /*Direita*/
+            margin-bottom: 40px;    /*Baixo*/
+            margin-left: 10px;      /*Esquerda*/ 
+
+            margin: 10px 10px 40px 10px; /*Mesma coisa que as 4 linhas acima, porém mais resumido*/
+           
+            outline-width: 10px;
+            outline-style: dashed;
+            outline-color: red;
+
+            outline: 10px dashed red; /*Mesma coisa que as 3 linhas acima, porém mais resumido*/
+        }
+
+
+        a{ /*inline-level*/
+            /*display: block; /*Transforma o link em box-level, porém não é recomendado*/
+            border-width: 10px;
+            border-style: groove;
+            border-color: rgb(200, 255, 0);
+            border: 10px groove rgb(200, 255, 0); /*Mesma coisa que as 3 linhas acima, porém mais resumido*/
+            }
+        img{
+            width: 150px;
+            height: 150px;
+            border-width: 10px;
+            border-style: groove;
+            border-color: rgb(200, 255, 0);
+            border: 10px groove rgb(200, 255, 0); /*Mesma coisa que as 3 linhas acima, porém mais resumido*/
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Exemplo de caixa box-level</h1>
+    <p>Parágrafos também são exemplos de box-level, mas os <a href="#">links são exemplos de caixas inline-level</a>. Vamos ver como tudo isso funciona.</p>
+    <p>Agora vamos inserir uma <img src="imagem-codigo-python.avif" alt=""> Aqui.</p>
+    
+</body>
+</html>

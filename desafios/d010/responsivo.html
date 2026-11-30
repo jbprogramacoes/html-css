@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Responsividade</title>
+    <style>
+        /* Estilos para responsividade */
+        body{
+            background-color: gray;
+        }
+
+        main{
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            min-width: 280px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        img{
+            max-width: 100%;          
+        }
+    </style>
+</head>
+<body>
+    <main>
+        h1>Teste de Responsividade</h1>
+        <p>Este é um teste de responsividade para verificar como o conteúdo se ajusta em diferentes tamanhos de tela.</p>
+        <p>Redimensione a janela do navegador para ver as mudanças.</p>
+        <picture>
+            <source media="(min-width: 600px)" srcset="imagens/irina-blok-pq.jpg">
+            <img src="imagens/irina-blok.jpg" alt="Imagem de teste de responsividade">
+        </picture>
+        <p>Este parágrafo é apenas para testar a responsividade do layout. Ele deve se ajustar corretamente em diferentes dispositivos.</p>
+    </main>
+    
+</body>
+</html>
