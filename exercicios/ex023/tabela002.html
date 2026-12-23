@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tabelas</title>
+    
     <style>
         body {
             font-family: Arial, Helvetica, sans-serif;            
         }
 
         table {
-            width: 500px;
+            width: 600px;
             border-collapse: collapse;
         }
 
@@ -19,13 +20,26 @@
             padding: 10px;
         }
 
+        caption {
+            font-size: 1.5em;
+            font-weight: bolder;
+            padding: 10px;
+            background-color: lightgray;
+        }
+
         thead, tfoot {
-            background-color: gray;
+            background-color: rgb(65, 65, 65);
             color: white;
+        }
+
+        tbody > tr:nth-child(2n) {
+            background-color: rgb(212, 211, 211);
+
         }
         td.num {
             text-align: right;
         }
+
     </style>
 </head>
 <body>
@@ -33,6 +47,7 @@
     <!--
         ANATOMIA PARA TABELAS GRANDES
         TABLE
+            CAPTION
             THEAD
                 TR, TD, TH
             TBODY
@@ -42,11 +57,12 @@
     -->
 
     <table>
+        <caption>População das Unidades Federativas</caption>
         <thead>
             <tr>
-                <th>Estado</th>
-                <th>População 2022</th>
-                <th>População 2026</th>
+                <th scope="col" >Estado</th>
+                <th scope="col" style="width: 100px;">População 2022</th>
+                <th scope="col" style="width: 100px;">População 2026</th>
 
             </tr>
         </thead>
@@ -192,7 +208,7 @@
         </tbody>
         <tfoot>
             <tr>
-                <th>Total de Habitantes</th>
+                <th scope="row">Total de Habitantes</th>
                 <td class="num"><strong>203 080 756</strong></td>
                 <td class="num"><strong>214 211 951</strong></td>
             </tr>
