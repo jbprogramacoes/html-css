@@ -13,10 +13,11 @@
         table {
             width: 600px;
             border-collapse: collapse;
+            position: relative;
         }
 
         td, th {
-            border: 1px solid black;
+            border: 1px solid rgb(0, 0, 0);
             padding: 10px;
         }
 
@@ -30,6 +31,13 @@
         thead, tfoot {
             background-color: rgb(65, 65, 65);
             color: white;
+        }
+
+        thead > tr > th{
+            position: sticky; /*Fixa no topo da tabela até o final rolar*/
+            top: -1px;
+             background-color: rgb(65, 65, 65);
+            
         }
 
         tbody > tr:nth-child(2n) {
@@ -215,6 +223,10 @@
 
         </tfoot>
     </table>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas sed ullam ipsum qui quasi nam repellat necessitatibus numquam possimus ea tempora autem omnis, magni id commodi, beatae blanditiis ducimus tenetur! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere consectetur veritatis culpa odit excepturi consequatur, velit, quo accusamus, labore praesentium expedita veniam doloribus magni obcaecati quisquam! Voluptas dicta id perferendis. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos, sequi sapiente similique eos iure sed quidem cum magni a incidunt, aperiam repudiandae obcaecati tenetur aspernatur? Tenetur voluptates voluptatibus deserunt saepe. Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit et unde ullam explicabo accusantium quaerat, magni illo commodi natus dolorem atque qui culpa itaque iusto consectetur? Iure nihil asperiores sed! Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates animi maxime pariatur minus veritatis praesentium officiis ducimus iste, magni dolor amet omnis, modi, repellat voluptatem eum! Vitae voluptate dolorum laboriosam. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate cum error voluptas a quisquam. Consequuntur reiciendis obcaecati quos reprehenderit molestiae neque ex fuga, excepturi nemo maxime, soluta quidem illum accusamus!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas sed ullam ipsum qui quasi nam repellat necessitatibus numquam possimus ea tempora autem omnis, magni id commodi, beatae blanditiis ducimus tenetur! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere consectetur veritatis culpa odit excepturi consequatur, velit, quo accusamus, labore praesentium expedita veniam doloribus magni obcaecati quisquam! Voluptas dicta id perferendis. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos, sequi sapiente similique eos iure sed quidem cum magni a incidunt, aperiam repudiandae obcaecati tenetur aspernatur? Tenetur voluptates voluptatibus deserunt saepe. Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit et unde ullam explicabo accusantium quaerat, magni illo commodi natus dolorem atque qui culpa itaque iusto consectetur? Iure nihil asperiores sed! Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates animi maxime pariatur minus veritatis praesentium officiis ducimus iste, magni dolor amet omnis, modi, repellat voluptatem eum! Vitae voluptate dolorum laboriosam. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate cum error voluptas a quisquam. Consequuntur reiciendis obcaecati quos reprehenderit molestiae neque ex fuga, excepturi nemo maxime, soluta quidem illum accusamus!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas sed ullam ipsum qui quasi nam repellat necessitatibus numquam possimus ea tempora autem omnis, magni id commodi, beatae blanditiis ducimus tenetur! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere consectetur veritatis culpa odit excepturi consequatur, velit, quo accusamus, labore praesentium expedita veniam doloribus magni obcaecati quisquam! Voluptas dicta id perferendis. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos, sequi sapiente similique eos iure sed quidem cum magni a incidunt, aperiam repudiandae obcaecati tenetur aspernatur? Tenetur voluptates voluptatibus deserunt saepe. Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit et unde ullam explicabo accusantium quaerat, magni illo commodi natus dolorem atque qui culpa itaque iusto consectetur? Iure nihil asperiores sed! Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates animi maxime pariatur minus veritatis praesentium officiis ducimus iste, magni dolor amet omnis, modi, repellat voluptatem eum! Vitae voluptate dolorum laboriosam. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate cum error voluptas a quisquam. Consequuntur reiciendis obcaecati quos reprehenderit molestiae neque ex fuga, excepturi nemo maxime, soluta quidem illum accusamus!</p>
     
 </body>
 </html>
